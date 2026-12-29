@@ -1,0 +1,32 @@
+# Compiled C++ files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.a
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Build directories
+build/
+bin/
+obj/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
