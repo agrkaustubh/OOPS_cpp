@@ -30,3 +30,6 @@ obj/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Code Runner generated C++ executables
+class
